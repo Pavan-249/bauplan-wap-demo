@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# generated data — regenerate with generate-bookings.py
+data/bookings_raw.csv
+data/bookings_raw_clean.csv
+data/bookings_clean.parquet
+data/bookings_raw.parquet
